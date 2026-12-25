@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
+<title>Botir Raimqulov • Backend Developer</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#091328"/><stop offset="1" stop-color="#142d47"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8ddcf9" opacity=".2"/></pattern>
+</defs>
+<rect width="1000" height="230" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="230" rx="18" fill="url(#dots)"/>
+<g font-family="monospace" fill="#62e6ce">
+<text x="50" y="57" font-size="17" letter-spacing="3">BACKEND DEVELOPER</text>
+<text x="47" y="132" font-size="65" font-family="Arial,sans-serif" font-weight="700" fill="#f2f7ff">Botir Raimqulov</text>
+<text x="50" y="183" font-size="21" fill="#bfd7f4">AI Engineering  /  Telegram  /  Automation</text>
+</g>
+<g fill="none" stroke="#62e6ce" stroke-width="3" stroke-linejoin="round">
+<path d="M725 115L835 48L945 115L835 182Z M725 115H945 M835 48V182" opacity=".55"/>
+<g fill="#142d47"><circle cx="725" cy="115" r="8"/><circle cx="945" cy="115" r="8"/><circle cx="835" cy="48" r="8"/><circle cx="835" cy="182" r="8"/>
+<rect x="786" y="81" width="98" height="68" rx="15"/></g>
+<path d="M817 104L805 115L817 126M853 104L865 115L853 126M841 99L829 131" stroke-width="5" stroke-linecap="round"/>
+</g></svg>
